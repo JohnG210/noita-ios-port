@@ -1,0 +1,22 @@
+ok
+diff --git a/runtime/msvcr120.c b/runtime/msvcr120.c
+index d8640ab..17aba78 100644
+--- a/runtime/msvcr120.c
++++ b/runtime/msvcr120.c
+@@ -195,12 +195,16 @@ static void run_onexit(CPU *c) {
+     }
+ }
+ HOST_CDECL(msvcr120, _cexit) { run_onexit(c); }
++// Optional host hook (an embedding app, e.g. the iOS port uploading a save) run before the process ends.
++__attribute__((weak)) void mina4mac_before_exit(int code);
+ HOST_CDECL(msvcr120, exit) {
++    if (mina4mac_before_exit) mina4mac_before_exit((int)ARG(0));
+     run_onexit(c);
+     fflush(NULL);
+     exit((int)ARG(0));
+ }
+ HOST_CDECL(msvcr120, _exit) {
++    if (mina4mac_before_exit) mina4mac_before_exit((int)ARG(0));
+     fflush(NULL);
+     _Exit((int)ARG(0));
+ }

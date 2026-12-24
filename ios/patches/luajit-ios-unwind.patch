@@ -1,0 +1,15 @@
+--- a/src/lj_arch.h	2026-12-22 23:09:06
++++ b/src/lj_arch.h	2026-12-22 23:09:06
+@@ -710,9 +710,11 @@
+ #endif
+ #endif
+ 
+-#if defined(LUAJIT_NO_UNWIND) || __GNU_COMPACT_EH__ || defined(__symbian__) || LJ_TARGET_IOS || LJ_TARGET_PS3 || LJ_TARGET_PS4 || LJ_TARGET_PS5
++#if defined(LUAJIT_NO_UNWIND) || __GNU_COMPACT_EH__ || defined(__symbian__) || (LJ_TARGET_IOS && !(defined(LUAJIT_IOS_UNWIND) && LJ_TARGET_ARM64)) || LJ_TARGET_PS3 || LJ_TARGET_PS4 || LJ_TARGET_PS5
+ #define LJ_NO_UNWIND		1
+ #endif
++/* LUAJIT_IOS_UNWIND (noita-ios): arm64 iOS has the same compact-unwind/DWARF unwinder as macOS; with the
++** JIT disabled every VM frame has static unwind info, so external unwinding works there. Opt-in only. */
+ 
+ #if !LJ_NO_UNWIND && !defined(LUAJIT_UNWIND_INTERNAL) && (LJ_ABI_WIN || (defined(LUAJIT_UNWIND_EXTERNAL) && (defined(__GNUC__) || defined(__clang__))))
+ #define LJ_UNWIND_EXT		1

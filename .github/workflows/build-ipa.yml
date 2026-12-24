@@ -1,0 +1,48 @@
+name: build-ipa
+# Manual only, on YOUR self-hosted Mac runner (labels: self-hosted, macOS, ARM64, noita-build). It recompiles your
+# own noita.exe, so the IPA never leaves that machine except to your private AltStore source: no artifacts, no
+# caches, no releases. Only people with write access can start it (workflow_dispatch).
+on:
+  workflow_dispatch:
+    inputs:
+      build:
+        description: "Build number (CFBundleVersion), e.g. 14"
+        required: true
+      publish:
+        description: "Publish to my private AltStore source after the checks pass"
+        type: boolean
+        default: false
+      notes:
+        description: "Release notes (source mode)"
+        required: false
+        default: ""
+permissions:
+  contents: read
+concurrency:
+  group: build-ipa
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: [self-hosted, macOS, ARM64, noita-build]
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - name: Privacy / no-redistribution scan
+        env:
+          PRIVACY_DENYLIST: ${{ secrets.PRIVACY_DENYLIST }}
+        run: python3 ci/privacy_scan.py .
+      - name: Tests
+        run: bash ci/run-tests.sh
+      - name: Build IPA (settings from ~/.config/noita-ios/env on the runner)
+        run: bash ci/build-ipa.sh "${{ inputs.build }}" "$HOME/noita-ios-out/b${{ inputs.build }}"
+      - name: Audit IPA (bundle id, build, device binary, no game files, no build-machine paths)
+        run: |
+          [ -f "${NOITA_ENV:-$HOME/.config/noita-ios/env}" ] && . "${NOITA_ENV:-$HOME/.config/noita-ios/env}"
+          python3 ci/audit-ipa.py "$(cat "$HOME/noita-ios-out/b${{ inputs.build }}/ipa-path.txt")" "${{ inputs.build }}" "${BUNDLE_ID:-io.github.noita-ios-port.noita}"
+      - name: Publish to my private AltStore source
+        if: ${{ inputs.publish }}
+        env:
+          NOTES: ${{ inputs.notes }}
+        run: |
+          set -a; [ -f "${NOITA_ENV:-$HOME/.config/noita-ios/env}" ] && . "${NOITA_ENV:-$HOME/.config/noita-ios/env}"; set +a
+          python3 ci/publish_feed.py "$(cat "$HOME/noita-ios-out/b${{ inputs.build }}/ipa-path.txt")" "${{ inputs.build }}" --notes "$NOTES"

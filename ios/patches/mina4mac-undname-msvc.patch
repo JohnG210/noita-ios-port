@@ -1,0 +1,41 @@
+diff --git a/runtime/undname.c b/runtime/undname.c
+index 3ca0cda..b0e1260 100644
+--- a/runtime/undname.c
++++ b/runtime/undname.c
+@@ -221,7 +221,7 @@ static char *type(Dm *d) {
+             const char *q = cv(*d->s++);
+             if (!q) return fail(d);
+             char *t = type(d);
+-            return fmt(d, "%s%s", t, q);
++            return fmt(d, "%s%s ", t, q);  // MSVC keeps a space after it: "std::pair<int const ,int>"
+         }
+         if (!strncmp(d->s, "$A6", 3)) {
+             d->s += 3;
+@@ -244,8 +244,8 @@ static char *type(Dm *d) {
+ char *undname_type(const char *decorated) {
+     Dm d = {.s = decorated};
+     if (*d.s == '.') d.s++;
+-    if (strncmp(d.s, "?A", 2)) return NULL;
+-    d.s += 2;
++    // ".?AV..." for classes/structs/unions/enums; other types (".I", "._K", ".PAVFoo@@") are plain type codes
++    if (!strncmp(d.s, "?A", 2)) d.s += 2;
+     char *t = type(&d);
+     char *out = d.fail || *d.s ? NULL : strdup(t);
+     for (int i = 0; i < d.npool; i++) free(d.pool[i]);
+diff --git a/tools/undnametest.py b/tools/undnametest.py
+index 29ffa34..d7ccde7 100644
+--- a/tools/undnametest.py
++++ b/tools/undnametest.py
+@@ -36,7 +36,11 @@ def normalise(s):
+     while ">>" in s:
+         s = s.replace(">>", "> >")
+     s = re.sub(r"::0x[0-9a-f]+::", "::`anonymous namespace'::", s)  # llvm prints a backreferenced one by id
+-    return re.sub(r"\((__\w+) \*(const)?\)", r"(\1*\2)", s)
++    s = re.sub(r"\((__\w+) \*(const)?\)", r"(\1*\2)", s)
++    # MSVC keeps a space after a cv-qualified template argument ("std::pair<int const ,int>"): Noita's own
++    # component schema (data/schemas/c8ecfb34...xml, written by the Windows build) has "> const ,class", and
++    # the schema hash in every save depends on it.
++    return re.sub(r"(?<=[\w>]) (const volatile|const|volatile)(?=[,>])", r" \1 ", s)
+ 
+ 
+ def main():

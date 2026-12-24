@@ -1,0 +1,18 @@
+diff --git a/src/gl/framebuffers.c b/src/gl/framebuffers.c
+index b0f02993..4733fb48 100644
+--- a/src/gl/framebuffers.c
++++ b/src/gl/framebuffers.c
+@@ -1814,3 +1814,13 @@ AliasExport(void,glClearNamedFramebufferiv,EXT,(GLuint framebuffer, GLenum buffe
+ AliasExport(void,glClearNamedFramebufferuiv,EXT,(GLuint framebuffer, GLenum buffer, GLint drawbuffer, const GLuint *value));
+ AliasExport(void,glClearNamedFramebufferfv,EXT,(GLuint framebuffer, GLenum buffer, GLint drawbuffer, const GLfloat *value));
+ AliasExport(void,glClearNamedFramebufferfi,EXT,(GLuint framebuffer, GLenum buffer, GLint drawbuffer, GLfloat depth, GLint stencil));
++
++// noita-ios: iOS has no default framebuffer object; the window is the UIKit view s framebuffer, so binding
++// framebuffer 0 must bind that one. The embedder calls this after making its context current.
++__attribute__((visibility("default"))) void gl4es_setMainFBO(GLuint fbo) {
++    if (!glstate) return;
++    glstate->fbo.mainfbo_fbo = fbo;
++    LOAD_GLES2_OR_OES(glBindFramebuffer);
++    GLuint cur = glstate->fbo.current_fb ? glstate->fbo.current_fb->id : 0;
++    gles_glBindFramebuffer(GL_FRAMEBUFFER, cur ? cur : fbo);
++}

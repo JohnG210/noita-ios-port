@@ -1,0 +1,5 @@
+Unofficial fan project. Noita is (c) Nolla Games; Steam is (c) Valve. No affiliation or endorsement.
+This repository contains no game files, no game data, no game-derived (recompiled) code and no FMOD files.
+mina4mac (c) 2026 Paul Straw, MIT: fetched at build time, patched by ios/patches/mina4mac-*.patch.
+Zip reader (ios/glue/unzip.c): RimWorld iOS port (JohnG210, MIT), based on port17 (c) 2026 samilry, MIT.
+Third-party libraries fetched and built at build time: SDL (zlib), gl4es (MIT), LuaJIT (MIT), SteamKit2 (LGPL-2.1).

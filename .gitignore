@@ -1,0 +1,10 @@
+build/
+*.ipa
+__pycache__/
+*.pyc
+bin/
+obj/
+out-dev/
+out-sim/
+.DS_Store
+local.env

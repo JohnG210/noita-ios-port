@@ -1,0 +1,627 @@
+<Directives xmlns="http://schemas.microsoft.com/netfx/2013/01/metadata">
+  <Application>
+    <Assembly Name="protobuf-net.Core">
+      <Type Name="ProtoBuf.Serializers.RepeatedSerializer">
+        <Method Name="CreateList">
+          <GenericArgument Name="SteamKit2.Internal.EBroadcastImageType, SteamKit2" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="SteamKit2.Internal.EChatSessionNotice, SteamKit2" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="SteamKit2.Internal.ECommunityItemClass, SteamKit2" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="SteamKit2.Internal.EContentDescriptorID, SteamKit2" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="SteamKit2.Internal.EGPUPerformanceLevel, SteamKit2" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="SteamKit2.Internal.EPublishedFileRevision, SteamKit2" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="SteamKit2.Internal.ESplitScalingFilter, SteamKit2" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="SteamKit2.Internal.ESplitScalingScaler, SteamKit2" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="SteamKit2.Internal.EStoreAppType, SteamKit2" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="SteamKit2.Internal.EStoreDiscoveryQueueType, SteamKit2" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="SteamKit2.Internal.EStreamTransport, SteamKit2" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="SteamKit2.Internal.EUpdaterType, SteamKit2" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="System.Boolean, System.Private.CoreLib" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="System.Double, System.Private.CoreLib" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="System.Int32, System.Private.CoreLib" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="System.Int64, System.Private.CoreLib" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="System.Single, System.Private.CoreLib" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="System.UInt32, System.Private.CoreLib" />
+        </Method>
+        <Method Name="CreateList">
+          <GenericArgument Name="System.UInt64, System.Private.CoreLib" />
+        </Method>
+      </Type>
+      <Type Name="ProtoBuf.Serializers.EnumSerializer">
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EACState, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EAgreementType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EAppContentDetectionType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EAppReportType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EAssetPropertyType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EAsyncGameSessionUserState, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EAsyncGameSessionUserVisibility, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EAuthSessionGuardType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EAuthSessionSecurityHistory, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EAuthTokenAppType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EAuthTokenPlatformType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EAuthTokenRevokeAction, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EAuthTokenState, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EAuthenticationType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EBanContentCheckResult, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EBatteryState, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EBluetoothDeviceType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EBroadcastChatPermission, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EBroadcastEncoderSetting, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EBroadcastImageType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EBroadcastPermission, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EBroadcastWatchLocation, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EBrowserFeatureStatus, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EBrowserGPUStatus, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ECLientTaskListType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ECPUGovernor, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EChatRoomGroupRank, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EChatRoomJoinState, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EChatRoomMemberStateChange, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EChatRoomMessageReactionType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EChatRoomNotificationLevel, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EChatRoomServerMessage, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EChatSessionNotice, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EChildProcessQueryCommand, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EChildProcessQueryExitCode, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EClientNotificationType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EClipRangeMethod, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EClipShareMethod, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ECloudGamingPlatform, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ECloudPendingRemoteOperation, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ECloudStoragePersistState, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EColorGamutLabelSet, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ECommentThreadType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ECommunityItemClass, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ECompromiseDetectionType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EContentCheckProvider, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EContentDeltaChunkDataLocation, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EContentDescriptorID, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EContentHubDiscountFilterType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EContentModeratorLevel, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EContentReportReason, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EContentReportResolution, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EContentReportSubjectAction, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EContentReportSubjectType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EControlledLegalCategoryStatus, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EEnhancedMarketAppearanceStatus, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EExportCodec, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EExternalSaleEventType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EFamilyGroupChangeLogType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EFamilyGroupRole, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EFamilyGroupsTwoFactorMethod, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EForumType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EGPUPerformanceLevel, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EGRMode, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EGameRecordingErrorType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EGameRecordingType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EGameSearchAction, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EGameSearchResult, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EGamescopeBlurMode, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EGetChannelsAlgorithm, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EGetGamesAlgorithm, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EGpuDriverId, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EGraphicsPerfOverlayLevel, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EHDRToneMapOperator, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EHDRVisualization, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EKeyEscrowUsage, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ELobbyStatus, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EMMSLobbyStatus, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EMarketingMessageAssociationType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EMarketingMessageClickLocation, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EMarketingMessageLookupType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EMarketingMessageTemplateType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EMarketingMessageType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EMarketingMessageVisibility, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EMessageReactionType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ENewSteamAnnouncementState, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ENotificationSetting, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EOSBranch, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EPartnerLinkTrackingBackfillSource, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EPersonaStateFlag, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EPlaytestStatus, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EPressOutletAction, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EProfileCustomizationStyle, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EProfileCustomizationType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EProtoAppType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EProtoClanEventType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EProtoExecutionSite, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EProtoServiceType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EProvideDeckFeedbackPreference, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EPublishedFileForSaleStatus, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EPublishedFileInappropriateProvider, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EPublishedFileInappropriateResult, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EPublishedFileQueryType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EPublishedFileRevision, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EPublishedFileStorageSystem, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EPurchaseRequestAction, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ERemoteClientBroadcastMsg, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ERemoteClientPairWifiAPResult, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ERemoteClientService, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ERemoteDeviceAuthorizationResult, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ERemoteDeviceStreamingResult, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EResolutionAutomation, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESDCardFormatStage, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESLSHelper, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESessionPersistence, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESharedLibraryExcludeReason, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESplitScalingFilter, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESplitScalingScaler, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStartupMovieVariant, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESteamDeckCompatibilityCategory, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESteamDeckCompatibilityFeedback, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESteamDeckCompatibilityResultDisplayType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESteamDeckCompatibilityTestResult, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESteamDeckKeyboardLayout, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESteamNotificationType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESteamOSCompatibilityCategory, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESteamOSCompatibilityResultDisplayType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESteamPipeOperationType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESteamPipeWorkType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESteamTVContentTemplate, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStorageBlockContentType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStorageBlockFileSystemType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStorageDriveMediaType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStorageFormatStage, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStoreAppType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStoreBrowseFilterFailure, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStoreCategoryType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStoreDiscoveryQueueType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStoreItemType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStoreLinkType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStreamDeviceFormFactor, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStreamInterface, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EStreamTransport, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESystemAudioChannel, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESystemAudioDirection, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESystemAudioPortDirection, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESystemAudioPortType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESystemDisplayCompatibilityMode, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESystemFanControlMode, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESystemServiceState, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ESystemUpdateNotificationType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ETextFilterSetting, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ETokenRenewalType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ETouchGesture, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ETrailerCategory, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ETwoFactorStatusFieldFlag, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.ETwoFactorUsageType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EUpdaterState, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EUpdaterType, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EUserReviewScore, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EUserReviewScorePreference, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EVRLinkCaps, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EValveIndexComponent, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EWindowStackingOrder, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EWindowsUpdateInstallationImpact, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.EWindowsUpdateRebootBehavior, SteamKit2" />
+        </Method>
+        <Method Name="CreateInt32">
+          <GenericArgument Name="SteamKit2.Internal.PartnerEventNotificationType, SteamKit2" />
+        </Method>
+      </Type>
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[SteamKit2.Internal.EBroadcastImageType, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[SteamKit2.Internal.EBroadcastImageType, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[SteamKit2.Internal.EChatSessionNotice, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[SteamKit2.Internal.EChatSessionNotice, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[SteamKit2.Internal.ECommunityItemClass, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[SteamKit2.Internal.ECommunityItemClass, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[SteamKit2.Internal.EContentDescriptorID, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[SteamKit2.Internal.EContentDescriptorID, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[SteamKit2.Internal.EGPUPerformanceLevel, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[SteamKit2.Internal.EGPUPerformanceLevel, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[SteamKit2.Internal.EPublishedFileRevision, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[SteamKit2.Internal.EPublishedFileRevision, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[SteamKit2.Internal.ESplitScalingFilter, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[SteamKit2.Internal.ESplitScalingFilter, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[SteamKit2.Internal.ESplitScalingScaler, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[SteamKit2.Internal.ESplitScalingScaler, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[SteamKit2.Internal.EStoreAppType, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[SteamKit2.Internal.EStoreAppType, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[SteamKit2.Internal.EStoreDiscoveryQueueType, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[SteamKit2.Internal.EStoreDiscoveryQueueType, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[SteamKit2.Internal.EStreamTransport, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[SteamKit2.Internal.EStreamTransport, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[SteamKit2.Internal.EUpdaterType, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[SteamKit2.Internal.EUpdaterType, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[System.Boolean, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[System.Boolean, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[System.Double, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[System.Double, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[System.Int32, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[System.Int32, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[System.Int64, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[System.Int64, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[System.Single, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[System.Single, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[System.UInt32, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[System.UInt32, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.StructValueChecker`1[[System.UInt64, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.TypeHelper`1[[System.UInt64, System.Private.CoreLib]]" Dynamic="Required All" />
+    </Assembly>
+    <Assembly Name="protobuf-net">
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[SteamKit2.Internal.EBroadcastImageType, SteamKit2]], System.Private.CoreLib],[SteamKit2.Internal.EBroadcastImageType, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[SteamKit2.Internal.EChatSessionNotice, SteamKit2]], System.Private.CoreLib],[SteamKit2.Internal.EChatSessionNotice, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[SteamKit2.Internal.ECommunityItemClass, SteamKit2]], System.Private.CoreLib],[SteamKit2.Internal.ECommunityItemClass, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[SteamKit2.Internal.EContentDescriptorID, SteamKit2]], System.Private.CoreLib],[SteamKit2.Internal.EContentDescriptorID, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[SteamKit2.Internal.EGPUPerformanceLevel, SteamKit2]], System.Private.CoreLib],[SteamKit2.Internal.EGPUPerformanceLevel, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[SteamKit2.Internal.EPublishedFileRevision, SteamKit2]], System.Private.CoreLib],[SteamKit2.Internal.EPublishedFileRevision, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[SteamKit2.Internal.ESplitScalingFilter, SteamKit2]], System.Private.CoreLib],[SteamKit2.Internal.ESplitScalingFilter, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[SteamKit2.Internal.ESplitScalingScaler, SteamKit2]], System.Private.CoreLib],[SteamKit2.Internal.ESplitScalingScaler, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[SteamKit2.Internal.EStoreAppType, SteamKit2]], System.Private.CoreLib],[SteamKit2.Internal.EStoreAppType, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[SteamKit2.Internal.EStoreDiscoveryQueueType, SteamKit2]], System.Private.CoreLib],[SteamKit2.Internal.EStoreDiscoveryQueueType, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[SteamKit2.Internal.EStreamTransport, SteamKit2]], System.Private.CoreLib],[SteamKit2.Internal.EStreamTransport, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[SteamKit2.Internal.EUpdaterType, SteamKit2]], System.Private.CoreLib],[SteamKit2.Internal.EUpdaterType, SteamKit2]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[System.Boolean, System.Private.CoreLib]], System.Private.CoreLib],[System.Boolean, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[System.Double, System.Private.CoreLib]], System.Private.CoreLib],[System.Double, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[System.Int32, System.Private.CoreLib]], System.Private.CoreLib],[System.Int32, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[System.Int64, System.Private.CoreLib]], System.Private.CoreLib],[System.Int64, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[System.Single, System.Private.CoreLib]], System.Private.CoreLib],[System.Single, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[System.UInt32, System.Private.CoreLib]], System.Private.CoreLib],[System.UInt32, System.Private.CoreLib]]" Dynamic="Required All" />
+      <Type Name="ProtoBuf.Internal.Serializers.RepeatedDecorator`2[[System.Collections.Generic.List`1[[System.UInt64, System.Private.CoreLib]], System.Private.CoreLib],[System.UInt64, System.Private.CoreLib]]" Dynamic="Required All" />
+    </Assembly>
+  </Application>
+</Directives>

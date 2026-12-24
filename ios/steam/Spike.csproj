@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework><PublishAotUsingRuntimePack>true</PublishAotUsingRuntimePack>
+    <OutputType>Library</OutputType>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <PublishAot>true</PublishAot>
+    <NativeLib>Static</NativeLib>
+    <InvariantGlobalization>true</InvariantGlobalization><IlcGenerateStackTraceData>true</IlcGenerateStackTraceData><UseSystemResourceKeys>false</UseSystemResourceKeys>
+    <AssemblyName>noitasteam</AssemblyName>
+    <SteamKitDir Condition="'$(SteamKitDir)' == ''">../SteamKit</SteamKitDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <TrimmerRootAssembly Include="SteamKit2" />
+    <TrimmerRootAssembly Include="protobuf-net" />
+    <TrimmerRootAssembly Include="protobuf-net.Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <RdXmlFile Include="rd.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(SteamKitDir)/SteamKit2/SteamKit2/SteamKit2.csproj" />
+  </ItemGroup>
+</Project>
