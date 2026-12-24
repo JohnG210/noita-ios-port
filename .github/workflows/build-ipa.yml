@@ -33,16 +33,17 @@ jobs:
         run: python3 ci/privacy_scan.py .
       - name: Tests
         run: bash ci/run-tests.sh
+      # Logs of a public repository are public: the full build log stays on the runner, only a scrubbed summary here.
       - name: Build IPA (settings from ~/.config/noita-ios/env on the runner)
-        run: bash ci/build-ipa.sh "${{ inputs.build }}" "$HOME/noita-ios-out/b${{ inputs.build }}"
+        run: bash ci/quiet.sh "$HOME/noita-ios-out/b${{ inputs.build }}.build.log" bash ci/build-ipa.sh "${{ inputs.build }}" "$HOME/noita-ios-out/b${{ inputs.build }}"
       - name: Audit IPA (bundle id, build, device binary, no game files, no build-machine paths)
         run: |
           [ -f "${NOITA_ENV:-$HOME/.config/noita-ios/env}" ] && . "${NOITA_ENV:-$HOME/.config/noita-ios/env}"
-          python3 ci/audit-ipa.py "$(cat "$HOME/noita-ios-out/b${{ inputs.build }}/ipa-path.txt")" "${{ inputs.build }}" "${BUNDLE_ID:-io.github.noita-ios-port.noita}"
+          bash ci/quiet.sh "$HOME/noita-ios-out/b${{ inputs.build }}.audit.log" python3 ci/audit-ipa.py "$(cat "$HOME/noita-ios-out/b${{ inputs.build }}/ipa-path.txt")" "${{ inputs.build }}" "${BUNDLE_ID:-io.github.noita-ios-port.noita}"
       - name: Publish to my private AltStore source
         if: ${{ inputs.publish }}
         env:
           NOTES: ${{ inputs.notes }}
         run: |
           set -a; [ -f "${NOITA_ENV:-$HOME/.config/noita-ios/env}" ] && . "${NOITA_ENV:-$HOME/.config/noita-ios/env}"; set +a
-          python3 ci/publish_feed.py "$(cat "$HOME/noita-ios-out/b${{ inputs.build }}/ipa-path.txt")" "${{ inputs.build }}" --notes "$NOTES"
+          bash ci/quiet.sh "$HOME/noita-ios-out/b${{ inputs.build }}.publish.log" python3 ci/publish_feed.py "$(cat "$HOME/noita-ios-out/b${{ inputs.build }}/ipa-path.txt")" "${{ inputs.build }}" --notes "$NOTES"
