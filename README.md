@@ -73,25 +73,19 @@ bash ci/build-ipa.sh 1 ~/noita-ios-out    # -> ~/noita-ios-out/Noita-0.1-b1.ipa
 
 The first run takes a while, because mina4mac recompiles the whole game. Later builds take a few minutes.
 
-### 3. Or build with GitHub Actions on your Mac
+### 3. Check the IPA before you install it
 
-`.github/workflows/build-ipa.yml` runs on a **self-hosted runner on your own Mac**, because the build needs your game and your FMOD download, and neither may go to GitHub. The IPA never leaves your Mac: there are no artifacts, caches or releases.
+```sh
+python3 ci/audit-ipa.py ~/noita-ios-out/Noita-0.1-b1.ipa 1 "$BUNDLE_ID"
+```
 
-1. In your fork, go to **Settings › Actions › Runners › New self-hosted runner** (macOS, ARM64). Follow GitHub's steps on your Mac, and when asked for labels, add **`noita-build`**. Install it as a service (`./svc.sh install && ./svc.sh start`).
-2. The runner reads the same `~/.config/noita-ios/env`.
-3. **Actions › build-ipa › Run workflow.** Enter a build number and, optionally, tick *Publish*. It runs these steps:
-   1. privacy scan;
-   2. tests;
-   3. `prepare-workspace.sh`;
-   4. build;
-   5. IPA audit (right bundle id and build, device binary, no game files, no build-machine paths);
-   6. publish to your private source.
+The audit checks the bundle id, the build number, that it's an iPhone (device) binary, and that it contains no game files and no paths from your Mac.
 
-Security: only people with write access can start `build-ipa`. In **Settings › Actions › General**, set "Require approval for all external contributors", so pull requests from forks can't run anything on your runner. The `checks` workflow, which runs on pushes and PRs, only uses GitHub's own runners.
+There's deliberately **no build workflow** in this repository. The build needs your game and your FMOD download, and the IPA contains code recompiled from your `noita.exe`, so it's built on your own Mac and never goes near GitHub. If you want a one-click build, put a workflow and a self-hosted runner in a **private** repository of your own: Actions logs of a public repository are public, and a self-hosted runner attached to a public repository can be reached by strangers' pull requests. The only workflow here, `checks`, runs the privacy scan and tests on GitHub's own machines.
 
 ### 4. Host your own private AltStore source
 
-`ci/publish_feed.py` (the workflow's *Publish* step, or run it yourself) copies the IPA to `FEED_DIR/ipa/` and writes `FEED_DIR/source.json`. Serve that folder from a web server **only you can reach**, then add `FEED_URL/source.json` as a source in AltStore. If you already run an AltStore source that aggregates several apps, set `FEED_MODE=altrepo` and `FEED_REFRESH_CMD` instead.
+`ci/publish_feed.py` (run it with the IPA path and build number) copies the IPA to `FEED_DIR/ipa/` and writes `FEED_DIR/source.json`. Serve that folder from a web server **only you can reach**, then add `FEED_URL/source.json` as a source in AltStore. If you already run an AltStore source that aggregates several apps, set `FEED_MODE=altrepo` and `FEED_REFRESH_CMD` instead.
 
 **Never** use a public host (GitHub Pages, Releases, a public bucket) for the IPA.
 

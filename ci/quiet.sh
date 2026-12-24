@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ci/quiet.sh <log file> <command...>: run a step with its full output in <log file> (on the runner only) and print a
-# short summary with home paths, IPs and hostnames removed, because Actions logs of a public repository are public.
+# short summary with home paths, IPs and hostnames removed, for logs that may end up somewhere shared (e.g. Actions logs).
 LOG=$1; shift
 mkdir -p "$(dirname "$LOG")"
 scrub() { sed -E "s#$HOME#~#g; s#/(Users|home)/[^/ ]+#~#g; s#\b([0-9]{1,3}\.){3}[0-9]{1,3}\b#<ip>#g; s#(https?://)[^/ ]+#\1<host>#g"; }
