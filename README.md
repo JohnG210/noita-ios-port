@@ -14,7 +14,7 @@ This runs the Windows (Steam) build of **Noita** natively on iPhone and iPad. Pa
 
 ## Features
 
-- **Native speed:** recompiled game code, around 60 fps on a recent iPhone. Full-screen layouts for phone and foldable screen shapes (iPad untested).
+- **Native speed:** recompiled game code (60 fps in the developer's logs on a recent foldable iPhone). Full-screen layouts for phone and foldable screen shapes (iPad untested).
 - **Touch controls:**
   - Move stick: push up to levitate, down to eat.
   - Aim stick, with four fire modes:
@@ -33,7 +33,7 @@ This runs the Windows (Steam) build of **Noita** natively on iPhone and iPad. Pa
     - When Noita starts, the app compares your phone's save with Steam Cloud. If only one side changed, it uploads or downloads.
     - When you **Save & Quit**, the phone's save is uploaded.
     - If the phone and another device (a PC or Steam Deck) both changed the save since the last sync, you're asked which one to keep, and the other is kept as a backup on the phone.
-    - Saves sync between your PC, Steam Deck and phone through Steam Cloud, the same way Steam does it.
+    - Saves move between your PC, Steam Deck and phone through Steam Cloud (tested with a Windows PC; Steam Deck untested).
 - **No achievements**, and nothing posted to your Steam profile.
 
 ## What you need
